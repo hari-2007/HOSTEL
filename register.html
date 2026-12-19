@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hostel – Student Registration</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; padding: 30px; }
+  .card { background: #fff; max-width: 520px; margin: auto; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+  h2 { color: #1f4e78; margin-top: 0; }
+  label { display: block; font-weight: bold; margin-top: 12px; }
+  input[type=text], input[type=email], input[type=date], select, textarea {
+    width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;
+  }
+  .inline { margin-top: 6px; }
+  .inline label { display: inline; font-weight: normal; margin-right: 12px; }
+  button { margin-top: 18px; background: #1f4e78; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h2>Hostel – Student Registration</h2>
+  <form action="RegisterServlet" method="post">
+    <label>Student Name</label>
+    <input type="text" name="studentName" required>
+
+    <label>Roll Number</label>
+    <input type="text" name="rollNo" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Check-in Date</label>
+    <input type="date" name="checkIn" required>
+
+    <label>Block / Hostel</label>
+    <select name="block" required>
+      <option value="">-- Select --</option>
+      <option value="Block A">Block A</option>
+      <option value="Block B">Block B</option>
+      <option value="Block C">Block C</option>
+    </select>
+
+    <label>Room Type</label>
+    <div class="inline">
+      <input type="radio" name="roomType" value="Single" required><label>Single</label>
+      <input type="radio" name="roomType" value="Double"><label>Double</label>
+      <input type="radio" name="roomType" value="Dormitory"><label>Dormitory</label>
+    </div>
+
+    <label>Facilities Needed</label>
+    <div class="inline">
+      <input type="checkbox" name="facilities" value="Wi-Fi"><label>Wi-Fi</label>
+      <input type="checkbox" name="facilities" value="Laundry"><label>Laundry</label>
+      <input type="checkbox" name="facilities" value="AC"><label>AC</label>
+      <input type="checkbox" name="facilities" value="Mess"><label>Mess</label>
+    </div>
+
+    <label>Remarks</label>
+    <textarea name="comments" rows="3"></textarea>
+
+    <button type="submit">Register</button>
+  </form>
+</div>
+</body>
+</html>
